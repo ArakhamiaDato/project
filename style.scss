@@ -1,0 +1,71 @@
+@font-face {
+    font-family:'ScienceGothic_Expanded-Medium';
+    src: url(./fonts/ScienceGothic_Expanded-Medium.ttf);
+    @font-face {
+        font-family: 'Saira_Condensed-Italic';
+        src: url(./fonts/Saira_Condensed-Italic.ttf);
+        @font-face {
+            font-family: 'Saira-Italic-VariableFont_wdth,wght';
+            src: url(./fonts/Saira-Italic-VariableFont_wdth\,wght.ttf);
+        }
+    }
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+h1{
+    font-family:'Saira-Italic-VariableFont_wdth,wght';
+    text-align: center
+}
+h2{
+ font-family: 'Saira-Italic-VariableFont_wdth,wght';
+ text-align: center
+}
+section{
+    text-align: center;
+}
+.navbar {
+  background-color: #000000;
+  border-bottom: 1px solid #44d62c;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+color: white;
+}
+.btn1{
+    background-color: #73E161;
+    margin: 0 auto;
+    padding: 0 auto;
+    display: block;
+    border-radius: 5px;
+    width: 120px;
+    height: 50px;
+    position: relative;
+    border:#73E161 ;
+}
