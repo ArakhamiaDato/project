@@ -1,0 +1,29 @@
+.razer-products .btn-solid {
+  background-color: #39d323;
+  color: #000;
+  border: none;
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.razer-products .btn-solid:hover {
+  background-color: #2db51b;
+  color: #000;
+}
+
+.razer-products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.razer-products .card {
+  width: 100%;
+  max-width: 320px;
+}/*# sourceMappingURL=laptops.css.map */
